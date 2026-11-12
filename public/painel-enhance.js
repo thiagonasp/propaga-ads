@@ -190,7 +190,4 @@
   setupSyncUi();
   render();
   pullRemote(false);
-  setInterval(() => pullRemote(false), 15000);
-  window.addEventListener('focus', () => pullRemote(false));
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) pullRemote(false); });
 })();
