@@ -1,3 +1,46 @@
 User-agent: *
 Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: Claude-User
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: Googlebot
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
+User-agent: bingbot
+Allow: /
+Disallow: /painel
+Disallow: /api/painel
+
 Sitemap: https://www.propagaads.com.br/sitemap.xml
